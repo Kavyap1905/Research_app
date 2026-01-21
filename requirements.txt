@@ -1,0 +1,9 @@
+streamlit
+langgraph
+langchain
+langchain-google-genai
+phidata
+duckduckgo-search
+pydantic
+google-generativeai
+lancedb
